@@ -1,0 +1,59 @@
+name: agrocare
+description: "Smart Crop Disease Detection & Agro Support System for Farmers"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.2 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking
+  http: ^1.2.0
+
+  # Image picker
+  image_picker: ^1.1.1
+
+  # Image caching
+  cached_network_image: ^3.3.1
+
+  # External links
+  url_launcher: ^6.2.5
+
+  # iOS icons
+  cupertino_icons: ^1.0.8
+
+  # Fonts
+  google_fonts: ^4.0.3
+
+  # Environment variables - ADDED
+  flutter_dotenv: ^5.1.0
+
+  # Localization support
+  flutter_localizations:
+    sdk: flutter
+  # Local storage for simple persistence
+  shared_preferences: ^2.2.0
+  firebase_core: ^4.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets - ADD .env file to assets
+  assets:
+    - assets/images/
+    - .env # ADD THIS LINE
+
+
+  # Fonts (optional - comment out if you don't have font files)
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: fonts/Roboto-Regular.ttf
